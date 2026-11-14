@@ -23,6 +23,8 @@ Je travaille exclusivement **au forfait, à distance et en mode asynchrone** (li
 3. **Diagnostic de Conformité & Pré-audit sur pièces**
    *Analyse de risques EBIOS RM, préparation ISO 27001, exigences PASSI / NIS 2 et architectures Local-First.*
 
+> *Modalités : Interventions réalisées exclusivement à distance et au forfait (livrable défini à l'avance, démarrage sur acompte de 30 % à la commande).*
+
 ---
 
 ### 📫 Contact & Devis
