@@ -6,8 +6,8 @@ J'accompagne les PME souveraines, éditeurs de logiciels, fondations et projets 
 - 🛡️ **15+ ans d'expérience IT & Cyber** (Ministère des Armées, STMicroelectronics, ESN qualifiées PASSI)
 - 🤖 **Approche IA-First & Local-First** : Audits et développement augmentés par agents IA (Claude Code, Google Antigravity)
 - 📦 **Projets & Open Source** :
-  - [**Dojo-101**](https://github.com/Aif4thah/Dojo-101) (+200 ⭐) — Référentiel méthodologique d'audit et de remédiation DevSecOps
-  - [**oraison.app**](https://oraison.app) — Application PWA & Android en production (Architecture 100 % hors-ligne, zéro serveur, zéro tracking, Security-by-Design)
+  - [**Dojo-101**](https://github.com/Aif4thah/Dojo-101) : Référentiel méthodologique d'audit et de remédiation DevSecOps
+  - [**oraison.app**](https://oraison.app) : PWA & Android en production (Architecture 100 % hors-ligne, zéro serveur, zéro tracking, Security-by-Design)
   - **VulnerableLightApp** — Plateforme de Pentest applicatif et de Secure Coding
 
 ---
@@ -22,8 +22,6 @@ Je travaille exclusivement **au forfait, à distance et en mode asynchrone** (li
    *Sécurisation des pipelines CI/CD, charte et garde-fous pour le déploiement d'agents IA / LLM en entreprise sans fuite de données.*
 3. **Diagnostic de Conformité & Pré-audit sur pièces**
    *Analyse de risques EBIOS RM, préparation ISO 27001, exigences PASSI / NIS 2 et architectures Local-First.*
-
-> *Note : Je n'interviens plus en régie à temps plein sur site ni auprès des organismes de formation.*
 
 ---
 
