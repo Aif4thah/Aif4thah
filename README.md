@@ -1,5 +1,5 @@
 ### Michaël Vacarella
-**Consultant Cybersécurité Senior — Audit, DevSecOps & Orchestration IA**
+**Consultant Cybersécurité Senior - Audit, DevSecOps & Orchestration IA**
 
 J'accompagne les PME souveraines, éditeurs de logiciels, fondations et projets à fort impact dans la sécurisation de leurs architectures et l'intégration sobre de l'IA.
 
