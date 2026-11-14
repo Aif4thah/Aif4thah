@@ -8,7 +8,7 @@ J'accompagne les PME souveraines, éditeurs de logiciels, fondations et projets 
 - 📦 **Projets & Open Source** :
   - [**Dojo-101**](https://github.com/Aif4thah/Dojo-101) : Référentiel méthodologique d'audit et de remédiation DevSecOps
   - [**oraison.app**](https://oraison.app) : PWA & Android en production (Architecture 100 % hors-ligne, zéro serveur, zéro tracking, Security-by-Design)
-  - **VulnerableLightApp** — Plateforme de Pentest applicatif et de Secure Coding
+  - **VulnerableLightApp** : Plateforme de Pentest applicatif et de Secure Coding
 
 ---
 
