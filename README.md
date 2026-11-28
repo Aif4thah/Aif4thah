@@ -17,7 +17,7 @@ J'accompagne les PME souveraines, éditeurs de logiciels, fondations et projets 
 Je travaille exclusivement **au forfait, à distance et en mode asynchrone** (livrables écrits directement exploitables + point de restitution ciblé), afin de garantir une profondeur d'analyse maximale sans réunionite :
 
 1. **Audit Flash de Sécurité & Pentest augmenté par IA**
-   *Revue de code source, audit de configuration, IaC (Terraform/Docker/K8s) et test d'intrusion applicatif (Web, Mobile, Active Directory).*
+   *Revue de code source, audit de configuration, IaC et test d'intrusion applicatif (Web, Mobile, Active Directory).*
 2. **Cadrage DevSecOps & Souveraineté IA (Basé sur Dojo-101)**
    *Sécurisation des pipelines CI/CD, charte et garde-fous pour le déploiement d'agents IA / LLM en entreprise sans fuite de données.*
 3. **Diagnostic de Conformité & Pré-audit sur pièces**
