@@ -49,5 +49,5 @@ J’interviens au **forfait** sur des périmètres techniques fermés — en dir
 ## Contact
 
 * **E-mail :** [michael.vacarella@pm.me](mailto:michael.vacarella@pm.me)
-* **LinkedIn :** [linkedin.com/in/votre-profil](https://www.linkedin.com/in/votre-profil) *(à remplacer par votre URL)*
+* **LinkedIn :** [linkedin.com/in/mvacarella/]([https://www.linkedin.com/in/votre-profil](https://www.linkedin.com/in/mvacarella/)) 
 * **Web :** [oraison.app](https://oraison.app)
