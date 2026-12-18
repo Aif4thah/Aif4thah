@@ -23,7 +23,7 @@ J’interviens au **forfait** sur des périmètres techniques fermés — en dir
 
 | Projet | Description |
 | :--- | :--- |
-| **[Dojo-101](https://github.com/Aif4thah/Dojo-101)** *(+200 ⭐)* | Référentiel méthodologique open source d’audit, de durcissement et de remédiation DevSecOps. |
+| **[Dojo-101](https://github.com/Aif4thah/Dojo-101)** | Référentiel méthodologique open source d’audit, de durcissement et de remédiation DevSecOps. |
 | **[VulnerableLightApp](https://github.com/Aif4thah/VulnerableLightApp)** | API volontairement vulnérable en C# dédiée au Secure Coding, à la revue de code et aux tests d’intrusion. |
 | **[oraison.app](https://oraison.app)** | Application en production (Google Play & PWA) conçue en Security-by-Design : 100 % hors-ligne, zéro serveur, zéro tracking. |
 
